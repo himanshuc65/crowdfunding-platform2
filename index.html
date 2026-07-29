@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crowdfunding Platform</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Crowdfunding Platform</h1>
+</header>
+
+<section class="container">
+
+    <h2>Create Campaign</h2>
+
+    <form id="campaignForm">
+
+        <input
+            type="text"
+            id="title"
+            placeholder="Campaign Title"
+            required
+        >
+
+        <input
+            type="text"
+            id="category"
+            placeholder="Category"
+            required
+        >
+
+        <textarea
+            id="description"
+            placeholder="Description"
+            required
+        ></textarea>
+
+        <input
+            type="number"
+            id="goal"
+            placeholder="Funding Goal"
+            required
+        >
+
+        <input
+            type="date"
+            id="deadline"
+            required
+        >
+
+        <input
+            type="text"
+            id="image"
+            placeholder="Image URL"
+        >
+
+        <button type="submit">
+            Create Campaign
+        </button>
+
+    </form>
+
+</section>
+
+<section class="container">
+
+    <h2>All Campaigns</h2>
+
+    <div id="campaignList"></div>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
